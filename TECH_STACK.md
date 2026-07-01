@@ -1,0 +1,1 @@
+Next.js, React, Tailwind, FastAPI, PostgreSQL, Redis, Qdrant, OpenRouter

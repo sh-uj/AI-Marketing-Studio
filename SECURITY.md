@@ -1,0 +1,1 @@
+JWT authentication, encrypted secrets, validation, audit logging.
